@@ -1,0 +1,10 @@
+@article{akram2027smarrc,
+  author  = {Akram, A. and Khan, N.},
+  title   = {{SMaRRC: Star Masked Residual Regression with Color Correction for Facial Expression Synthesis}},
+  journal = {International Journal of Machine Learning and Cybernetics},
+  volume  = {18},
+  number  = {13},
+  year    = {2027},
+  doi     = {10.1007/s13042-026-03412-x},
+  url     = {https://doi.org/10.1007/s13042-026-03412-x}
+}
